@@ -1,0 +1,341 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#120d0a;
+  color:white;
+  overflow-x:hidden;
+}
+img{
+  border:2px solid red;
+}
+.card img{
+  width:100%;
+  object-fit:contain;
+  filter:drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+}
+
+/* NAVBAR */
+
+.navbar{
+  width:100%;
+  padding:20px 40px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  position:fixed;
+
+  backdrop-filter:blur(10px);
+
+  z-index:1000;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:bold;
+  letter-spacing:3px;
+}
+
+.nav-buttons button{
+  margin-left:10px;
+
+  padding:10px 15px;
+
+  border:none;
+  border-radius:10px;
+
+  background:#c68b59;
+  color:white;
+
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:100px 50px;
+
+  gap:50px;
+}
+
+.hero-text{
+  width:50%;
+  animation:slideLeft 1.5s ease;
+}
+
+.hero-text h1{
+  font-size:70px;
+  margin-bottom:20px;
+}
+
+.hero-text p{
+  font-size:20px;
+  color:#d8c3b0;
+  margin-bottom:30px;
+}
+
+.explore-btn{
+  padding:15px 30px;
+
+  border:none;
+  border-radius:30px;
+
+  background:#e0a96d;
+  color:white;
+
+  font-size:18px;
+
+  cursor:pointer;
+
+  transition:0.4s;
+}
+
+.explore-btn:hover{
+  transform:scale(1.05);
+}
+
+.hero-image{
+  width:40%;
+  animation:float 4s infinite ease-in-out;
+}
+
+.hero-image img{
+  width:100%;
+  border-radius:30px;
+}
+
+/* PRODUCTS */
+
+.products{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+
+  gap:30px;
+
+  padding:80px 40px;
+}
+
+.card{
+  width:280px;
+
+  background:rgba(255,255,255,0.05);
+
+  border-radius:25px;
+
+  padding:20px;
+
+  backdrop-filter:blur(10px);
+
+  transition:0.5s;
+
+  cursor:pointer;
+}
+
+.card:hover{
+  transform:rotateY(10deg) translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  border-radius:20px;
+  margin-bottom:15px;
+}
+
+.card h2{
+  margin-bottom:10px;
+}
+
+.card p{
+  color:#c7b4a3;
+  margin-bottom:10px;
+}
+
+/* CART */
+
+.cart-box{
+  position:fixed;
+
+  right:20px;
+  bottom:20px;
+
+  width:250px;
+
+  background:rgba(0,0,0,0.7);
+
+  padding:20px;
+
+  border-radius:20px;
+}
+
+/* ANIMATIONS */
+
+@keyframes slideLeft{
+  from{
+    opacity:0;
+    transform:translateX(-100px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateX(0);
+  }
+}
+
+@keyframes float{
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-20px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+}
+/* PREMIUM BACKGROUND */
+
+body{
+  background:
+  linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+  url("assets/images/bg-texture.jpg");
+
+  background-size:cover;
+  background-attachment:fixed;
+}
+
+/* GLASSMORPHISM */
+
+.card{
+  position:relative;
+
+  overflow:hidden;
+
+  border:1px solid rgba(255,255,255,0.1);
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,0.4);
+
+  transform-style:preserve-3d;
+}
+
+/* ROTATION */
+
+.card:hover{
+  transform:
+  rotateY(12deg)
+  rotateX(5deg)
+  scale(1.05)
+  translateY(-10px);
+}
+
+/* PRODUCT IMAGE FLOAT */
+
+.card img{
+  animation:jarFloat 4s infinite ease-in-out;
+}
+
+/* LABEL */
+
+.label{
+  position:absolute;
+
+  top:15px;
+  right:15px;
+
+  background:#e0a96d;
+
+  color:black;
+
+  padding:6px 12px;
+
+  border-radius:20px;
+
+  font-size:12px;
+  font-weight:bold;
+
+  letter-spacing:2px;
+}
+
+/* CHECKOUT BUTTON */
+
+.checkout-btn{
+  width:100%;
+
+  margin-top:15px;
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:20px;
+
+  background:#e0a96d;
+
+  color:black;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:0.4s;
+}
+
+.checkout-btn:hover{
+  transform:scale(1.03);
+}
+
+/* CINEMATIC SCROLL */
+
+.products{
+  animation:fadeUp 1.5s ease;
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes jarFloat{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-15px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+
+}
+
+@keyframes fadeUp{
+
+  from{
+    opacity:0;
+    transform:translateY(100px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
